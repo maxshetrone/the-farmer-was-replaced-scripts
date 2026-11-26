@@ -1,7 +1,5 @@
-from hay import farm_hay_extra_drones
-from utils import goto
+from wood import farm_wood
 
-goto(0, 0)
+clear()
 while True:
-    if spawn_drone(farm_hay_extra_drones):
-        move(East)
+    farm_wood()
